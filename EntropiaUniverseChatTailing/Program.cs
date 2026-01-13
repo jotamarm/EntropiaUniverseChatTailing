@@ -92,7 +92,7 @@ static void playHofSound2()
 
 static void addMsgToDiscord(string text)
 {
-    var webhookUrl = "https://discord.com/api/webhooks/1295692797487353857/cb9jcJWXFWTtOtCZQ3YY-sOpFWdwwbqBXRs9yIWq7Kdf0HooB22N1rC6CzmbLR0uSLx7";
+    var webhookUrl = "#";
 
     using (var client = new HttpClient())
     {
